@@ -1,0 +1,9 @@
+langchain
+langchain-community
+chromadb
+ollama
+pypdf
+tiktoken
+python-dotenv
+langchain-ollama
+streamlit
