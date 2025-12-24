@@ -111,6 +111,8 @@ Future improvements:
    
 3. Run the evaluation:
    python -m src.evaluate
+   python run.py
+
    
 ## UI
 

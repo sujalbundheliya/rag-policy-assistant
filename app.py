@@ -28,3 +28,10 @@ if question:
 
     st.subheader("Answer")
     st.write(result["answer"])
+    
+if result.get("sources"):
+    st.subheader("Sources")
+    for src in result["sources"]:
+        st.write(f"- {src}")
+
+
